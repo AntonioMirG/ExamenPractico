@@ -9,6 +9,6 @@
 
 ## Mejoras
 
-+**Primera mejora:** La primera mejora es un footer super básico, con un párrafo y un nav super básico.
++ **Primera mejora:** La primera mejora es un footer super básico, con un párrafo y un nav super básico.
 
-+**Segunda mejora:** La segunda mejora consiste en un div, con otro párrafo y una imagen de un prado para calmar a las bestias.
++ **Segunda mejora:** La segunda mejora consiste en un div, con otro párrafo y una imagen de un prado para calmar a las bestias.
